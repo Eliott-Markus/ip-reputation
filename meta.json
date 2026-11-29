@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-11-28T11:56:14Z",
+ "generated_at": "2026-11-29T12:06:13Z",
  "files": {
   "ipv4.txt.gz": {
-   "ranges": 1324137,
-   "sha256": "db259763616dd7af54695131c9bfe347ce4a4dc9d1d39fd2cdcecd1e9f77d81f",
-   "bytes": 6466690
+   "ranges": 1328467,
+   "sha256": "9b069048094ade1f5fdbd160f0a78bb000a0d5cdad315aac077a20e5a84ec77c",
+   "bytes": 6489945
   },
   "ipv6.txt.gz": {
-   "ranges": 7482,
-   "sha256": "1888ae52306c53f5c1dbff7c2e6d36a4c1c1306ff3e64298fe8ac116c4daac07",
-   "bytes": 45201
+   "ranges": 7496,
+   "sha256": "27fa0e35f93b908a69b240e8e09ab948bf881e82fe0f832ba00302b866a47806",
+   "bytes": 45283
   }
  },
  "sources": {
   "tor_bulk_exits": {
    "url": "https://check.torproject.org/torbulkexitlist",
    "what": "Tor exit nodes (IPv4)",
-   "count": 1263
+   "count": 1262
   },
   "tor_relays": {
    "url": "https://onionoo.torproject.org/details?flag=Exit&running=true&fields=or_addresses,exit_addresses",
@@ -26,7 +26,7 @@
   "x4b_vpn_v4": {
    "url": "https://raw.githubusercontent.com/X4BNet/lists_vpn/main/output/vpn/ipv4.txt",
    "what": "VPN providers",
-   "count": 11194
+   "count": 11236
   },
   "x4b_vpn_v6": {
    "url": "https://raw.githubusercontent.com/X4BNet/lists_vpn/main/output/vpn/ipv6.txt",
@@ -41,17 +41,17 @@
   "x4b_datacenter_v6": {
    "url": "https://raw.githubusercontent.com/X4BNet/lists_vpn/main/output/datacenter/ipv6.txt",
    "what": "Datacenter / hosting",
-   "count": 8692
+   "count": 8723
   },
   "firehol_level1": {
    "url": "https://iplists.firehol.org/files/firehol_level1.netset",
    "what": "FireHOL level 1 blocklist",
-   "count": 4611
+   "count": 4600
   },
   "firehol_proxies": {
    "url": "https://iplists.firehol.org/files/firehol_proxies.netset",
    "what": "FireHOL open / abusive proxies",
-   "count": 2951336
+   "count": 2959604
   },
   "aws": {
    "url": "https://ip-ranges.amazonaws.com/ip-ranges.json",
