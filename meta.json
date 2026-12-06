@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-05T12:09:32Z",
+ "generated_at": "2026-12-06T12:06:24Z",
  "files": {
   "ipv4.txt.gz": {
-   "ranges": 1361576,
-   "sha256": "e0fe489a5ac45a1308fea51e3f915e31457816317cb4920b49de45930664d204",
-   "bytes": 6651342
+   "ranges": 1360244,
+   "sha256": "422023aada949a0011b6d5c260b2326ad20c539ac03383d77a4238a63ca170ad",
+   "bytes": 6646125
   },
   "ipv6.txt.gz": {
-   "ranges": 7309,
-   "sha256": "a67876d9c2686f60134a1af2dafc6547e9c9ae7378c162dd2a06be68866d0bb3",
-   "bytes": 44284
+   "ranges": 7289,
+   "sha256": "bc1bf150952613ff5a6b1ee9884c399a34e3130a26ca58f8757adc8dbe247be8",
+   "bytes": 44094
   }
  },
  "sources": {
   "tor_bulk_exits": {
    "url": "https://check.torproject.org/torbulkexitlist",
    "what": "Tor exit nodes (IPv4)",
-   "count": 1282
+   "count": 1283
   },
   "tor_relays": {
    "url": "https://onionoo.torproject.org/details?flag=Exit&running=true&fields=or_addresses,exit_addresses",
    "what": "Tor exit relays (IPv4 + IPv6)",
-   "count": 8213
+   "count": 8202
   },
   "x4b_vpn_v4": {
    "url": "https://raw.githubusercontent.com/X4BNet/lists_vpn/main/output/vpn/ipv4.txt",
    "what": "VPN providers",
-   "count": 11312
+   "count": 11306
   },
   "x4b_vpn_v6": {
    "url": "https://raw.githubusercontent.com/X4BNet/lists_vpn/main/output/vpn/ipv6.txt",
    "what": "VPN providers",
-   "count": 613
+   "count": 732
   },
   "x4b_datacenter_v4": {
    "url": "https://raw.githubusercontent.com/X4BNet/lists_vpn/main/output/datacenter/ipv4.txt",
    "what": "Datacenter / hosting",
-   "count": 46041
+   "count": 45926
   },
   "x4b_datacenter_v6": {
    "url": "https://raw.githubusercontent.com/X4BNet/lists_vpn/main/output/datacenter/ipv6.txt",
    "what": "Datacenter / hosting",
-   "count": 8497
+   "count": 8504
   },
   "firehol_level1": {
    "url": "https://iplists.firehol.org/files/firehol_level1.netset",
@@ -51,7 +51,7 @@
   "firehol_proxies": {
    "url": "https://iplists.firehol.org/files/firehol_proxies.netset",
    "what": "FireHOL open / abusive proxies",
-   "count": 3011798
+   "count": 3010495
   },
   "aws": {
    "url": "https://ip-ranges.amazonaws.com/ip-ranges.json",
