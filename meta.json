@@ -1,32 +1,32 @@
 {
- "generated_at": "2026-12-08T14:36:35Z",
+ "generated_at": "2026-12-09T16:56:16Z",
  "files": {
   "ipv4.txt.gz": {
-   "ranges": 1362254,
-   "sha256": "08480656f2865dd7e2b19ab93f41b66ea2342fd91e8e16a754e1606b0094f6d8",
-   "bytes": 6651622
+   "ranges": 1367158,
+   "sha256": "2586980d1e791f8e773abd6525dea27dfd2447512958f4c5fca0f29bf382bf3c",
+   "bytes": 6677356
   },
   "ipv6.txt.gz": {
-   "ranges": 7273,
-   "sha256": "9755f9698300e31a5f6ee3f7f9c5340b2d75bab918d5f88fa0ee2e47a3201188",
-   "bytes": 44021
+   "ranges": 7269,
+   "sha256": "d1a21ad245379e968f68f75859bcbdec0a3ca0551291732a35f54aba97ec201c",
+   "bytes": 43991
   }
  },
  "sources": {
   "tor_bulk_exits": {
    "url": "https://check.torproject.org/torbulkexitlist",
    "what": "Tor exit nodes (IPv4)",
-   "count": 1287
+   "count": 1321
   },
   "tor_relays": {
    "url": "https://onionoo.torproject.org/details?flag=Exit&running=true&fields=or_addresses,exit_addresses",
    "what": "Tor exit relays (IPv4 + IPv6)",
-   "count": 8210
+   "count": 8186
   },
   "x4b_vpn_v4": {
    "url": "https://raw.githubusercontent.com/X4BNet/lists_vpn/main/output/vpn/ipv4.txt",
    "what": "VPN providers",
-   "count": 11311
+   "count": 11313
   },
   "x4b_vpn_v6": {
    "url": "https://raw.githubusercontent.com/X4BNet/lists_vpn/main/output/vpn/ipv6.txt",
@@ -46,22 +46,22 @@
   "firehol_level1": {
    "url": "https://iplists.firehol.org/files/firehol_level1.netset",
    "what": "FireHOL level 1 blocklist",
-   "count": 4631
+   "count": 4623
   },
   "firehol_proxies": {
    "url": "https://iplists.firehol.org/files/firehol_proxies.netset",
    "what": "FireHOL open / abusive proxies",
-   "count": 3015840
+   "count": 3022151
   },
   "aws": {
    "url": "https://ip-ranges.amazonaws.com/ip-ranges.json",
    "what": "Amazon Web Services",
-   "count": 17904
+   "count": 17915
   },
   "gcp": {
    "url": "https://www.gstatic.com/ipranges/cloud.json",
    "what": "Google Cloud",
-   "count": 1153
+   "count": 1163
   },
   "oracle": {
    "url": "https://docs.oracle.com/en-us/iaas/tools/public_ip_ranges.json",
