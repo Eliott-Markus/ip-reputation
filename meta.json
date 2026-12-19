@@ -1,32 +1,32 @@
 {
- "generated_at": "2026-12-18T09:47:00Z",
+ "generated_at": "2026-12-19T09:21:49Z",
  "files": {
   "ipv4.txt.gz": {
-   "ranges": 1375069,
-   "sha256": "85b39aaf1487b6ee01041b5048402ff48389eff535c85b401c9813cd70986848",
-   "bytes": 6715893
+   "ranges": 1372939,
+   "sha256": "c80b61eb073a3b95dfa4895fe37afd622cf632639d67e803ab7352016a3856bb",
+   "bytes": 6705601
   },
   "ipv6.txt.gz": {
    "ranges": 7332,
-   "sha256": "1cd821de6d01b049d3b50dbd16977dfffe9cf5814c081605e81777f3bce8d16c",
-   "bytes": 44409
+   "sha256": "c98de02760d2a69817c13e2fd0272d1728aed219a1042e536c28855bd998b0de",
+   "bytes": 44400
   }
  },
  "sources": {
   "tor_bulk_exits": {
    "url": "https://check.torproject.org/torbulkexitlist",
    "what": "Tor exit nodes (IPv4)",
-   "count": 1349
+   "count": 1351
   },
   "tor_relays": {
    "url": "https://onionoo.torproject.org/details?flag=Exit&running=true&fields=or_addresses,exit_addresses",
    "what": "Tor exit relays (IPv4 + IPv6)",
-   "count": 8747
+   "count": 8734
   },
   "x4b_vpn_v4": {
    "url": "https://raw.githubusercontent.com/X4BNet/lists_vpn/main/output/vpn/ipv4.txt",
    "what": "VPN providers",
-   "count": 11441
+   "count": 11423
   },
   "x4b_vpn_v6": {
    "url": "https://raw.githubusercontent.com/X4BNet/lists_vpn/main/output/vpn/ipv6.txt",
@@ -46,17 +46,17 @@
   "firehol_level1": {
    "url": "https://iplists.firehol.org/files/firehol_level1.netset",
    "what": "FireHOL level 1 blocklist",
-   "count": 4622
+   "count": 4621
   },
   "firehol_proxies": {
    "url": "https://iplists.firehol.org/files/firehol_proxies.netset",
    "what": "FireHOL open / abusive proxies",
-   "count": 3030116
+   "count": 3028177
   },
   "aws": {
    "url": "https://ip-ranges.amazonaws.com/ip-ranges.json",
    "what": "Amazon Web Services",
-   "count": 17981
+   "count": 17987
   },
   "gcp": {
    "url": "https://www.gstatic.com/ipranges/cloud.json",
@@ -76,7 +76,7 @@
   "linode": {
    "url": "https://geoip.linode.com/",
    "what": "Linode / Akamai",
-   "count": 5511
+   "count": 5513
   }
  }
 }
