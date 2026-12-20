@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-19T09:21:49Z",
+ "generated_at": "2026-12-20T03:24:02Z",
  "files": {
   "ipv4.txt.gz": {
-   "ranges": 1372939,
-   "sha256": "c80b61eb073a3b95dfa4895fe37afd622cf632639d67e803ab7352016a3856bb",
-   "bytes": 6705601
+   "ranges": 1372985,
+   "sha256": "bf78baef35ced8d8cbf6b0fd5e894101f6c96e4195f432fad2b4e507652dfbbd",
+   "bytes": 6705968
   },
   "ipv6.txt.gz": {
-   "ranges": 7332,
-   "sha256": "c98de02760d2a69817c13e2fd0272d1728aed219a1042e536c28855bd998b0de",
-   "bytes": 44400
+   "ranges": 7331,
+   "sha256": "936489a29cc4d31bdcdee12931ffc8b7b458bda2602478b4428fc9a564038528",
+   "bytes": 44383
   }
  },
  "sources": {
@@ -21,7 +21,7 @@
   "tor_relays": {
    "url": "https://onionoo.torproject.org/details?flag=Exit&running=true&fields=or_addresses,exit_addresses",
    "what": "Tor exit relays (IPv4 + IPv6)",
-   "count": 8734
+   "count": 8759
   },
   "x4b_vpn_v4": {
    "url": "https://raw.githubusercontent.com/X4BNet/lists_vpn/main/output/vpn/ipv4.txt",
@@ -46,17 +46,17 @@
   "firehol_level1": {
    "url": "https://iplists.firehol.org/files/firehol_level1.netset",
    "what": "FireHOL level 1 blocklist",
-   "count": 4621
+   "count": 4619
   },
   "firehol_proxies": {
    "url": "https://iplists.firehol.org/files/firehol_proxies.netset",
    "what": "FireHOL open / abusive proxies",
-   "count": 3028177
+   "count": 3028228
   },
   "aws": {
    "url": "https://ip-ranges.amazonaws.com/ip-ranges.json",
    "what": "Amazon Web Services",
-   "count": 17987
+   "count": 17991
   },
   "gcp": {
    "url": "https://www.gstatic.com/ipranges/cloud.json",
