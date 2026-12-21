@@ -1,62 +1,62 @@
 {
- "generated_at": "2026-12-20T03:24:02Z",
+ "generated_at": "2026-12-21T03:26:47Z",
  "files": {
   "ipv4.txt.gz": {
-   "ranges": 1372985,
-   "sha256": "bf78baef35ced8d8cbf6b0fd5e894101f6c96e4195f432fad2b4e507652dfbbd",
-   "bytes": 6705968
+   "ranges": 1359915,
+   "sha256": "033d2b886f902b394cc41d01b3e76df38dedf5cde8effcf2e01840a99840f4fd",
+   "bytes": 6644484
   },
   "ipv6.txt.gz": {
-   "ranges": 7331,
-   "sha256": "936489a29cc4d31bdcdee12931ffc8b7b458bda2602478b4428fc9a564038528",
-   "bytes": 44383
+   "ranges": 7288,
+   "sha256": "95bf874595db7a58993ec395e21295885073fac64dff107538dd0728c2e51785",
+   "bytes": 44062
   }
  },
  "sources": {
   "tor_bulk_exits": {
    "url": "https://check.torproject.org/torbulkexitlist",
    "what": "Tor exit nodes (IPv4)",
-   "count": 1351
+   "count": 1347
   },
   "tor_relays": {
    "url": "https://onionoo.torproject.org/details?flag=Exit&running=true&fields=or_addresses,exit_addresses",
    "what": "Tor exit relays (IPv4 + IPv6)",
-   "count": 8759
+   "count": 8762
   },
   "x4b_vpn_v4": {
    "url": "https://raw.githubusercontent.com/X4BNet/lists_vpn/main/output/vpn/ipv4.txt",
    "what": "VPN providers",
-   "count": 11423
+   "count": 11417
   },
   "x4b_vpn_v6": {
    "url": "https://raw.githubusercontent.com/X4BNet/lists_vpn/main/output/vpn/ipv6.txt",
    "what": "VPN providers",
-   "count": 752
+   "count": 678
   },
   "x4b_datacenter_v4": {
    "url": "https://raw.githubusercontent.com/X4BNet/lists_vpn/main/output/datacenter/ipv4.txt",
    "what": "Datacenter / hosting",
-   "count": 46204
+   "count": 46202
   },
   "x4b_datacenter_v6": {
    "url": "https://raw.githubusercontent.com/X4BNet/lists_vpn/main/output/datacenter/ipv6.txt",
    "what": "Datacenter / hosting",
-   "count": 8557
+   "count": 8490
   },
   "firehol_level1": {
    "url": "https://iplists.firehol.org/files/firehol_level1.netset",
    "what": "FireHOL level 1 blocklist",
-   "count": 4619
+   "count": 4618
   },
   "firehol_proxies": {
    "url": "https://iplists.firehol.org/files/firehol_proxies.netset",
    "what": "FireHOL open / abusive proxies",
-   "count": 3028228
+   "count": 3017439
   },
   "aws": {
    "url": "https://ip-ranges.amazonaws.com/ip-ranges.json",
    "what": "Amazon Web Services",
-   "count": 17991
+   "count": 17990
   },
   "gcp": {
    "url": "https://www.gstatic.com/ipranges/cloud.json",
